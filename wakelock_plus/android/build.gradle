@@ -8,11 +8,11 @@ if (agpMajor < 9) {
     project.pluginManager.apply('org.jetbrains.kotlin.android')
 }
 
-group 'dev.fluttercommunity.plus.wakelock'
-version '1.0-SNAPSHOT'
+group = 'dev.fluttercommunity.plus.wakelock'
+version = '1.0-SNAPSHOT'
 
 android {
-    namespace 'dev.fluttercommunity.plus.wakelock'
+    namespace = 'dev.fluttercommunity.plus.wakelock'
     compileSdk = flutter.compileSdkVersion
 
     compileOptions {
